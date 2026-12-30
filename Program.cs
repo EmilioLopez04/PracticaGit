@@ -11,6 +11,11 @@
             {
                 campeon.Atacar();
             }
+            foreach(IHabilidad campeon in campeones)
+            {
+                campeon.UsarHabilidad();
+            }
+            
             var mostrar = campeones.Where(x => x.Dmg >= 60)
                 .OrderByDescending(x => x.Dmg);
             foreach (Campeones busqueda in mostrar)
