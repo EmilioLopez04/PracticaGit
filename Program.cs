@@ -7,6 +7,10 @@
         {
             List<Campeones> campeones = await CargarCampeones();
 
+            foreach(Campeones campeon in campeones)
+            {
+                campeon.Atacar();
+            }
             var mostrar = campeones.Where(x => x.Dmg >= 60)
                 .OrderByDescending(x => x.Dmg);
             foreach (Campeones busqueda in mostrar)
